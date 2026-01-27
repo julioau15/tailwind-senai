@@ -11,6 +11,41 @@ Os principais exemplos são:
 * Netflix: Implementou o Tailwind para o site Netflix Top 10, reduzindo drasticamente o tamanho do arquivo CSS.
 * Shopify: Adotou a tecnologia em partes de sua infraestrutura e sites institucionais.
 * GitHub: Utiliza o Tailwind em projetos específicos, como o site do GitHub Copilot.
+* OpenAI: Ferramentas e interfaces como o ChatGPT e o showcase da OpenAI fazem uso do framework.
+
+### Algumas Funcionalidades
+
+#### Responsividade facilitada (Mobile-First)
+No Tailwind você utiliza prefixos diretamente na classe. O padrão é para celulares.
+
+`w-full:` Ocupa 100% da largura (padrão).
+
+`md:w-1/2:` Ocupa 50% em tablets.
+
+`lg:w-1/4:` Ocupa 25% em desktops.
+
+#### Estados Condicionais (Hover, Focus, Active)
+
+No tailwind é possível definir o tipo de ação executada a depender do seu estado.
+
+1. `hover:bg-blue-700`  //muda a cor de fundo para azul ao passar o mouse
+
+2. `focus:ring-2`  //adiciona um anel de destaque ao clicar em um campo de texto
+
+3. `disabled:opacity-50`  // esmaece um botão desativado automaticamente
+
+#### Dark Mode nativo
+
+O tailwind possui suporte integrado para modo escuro, basta apenas utilizar o prefixo: <strong>`dark:`</strong>
+
+ex. `class="bg-white text-black dark:bg-gray-900 dark:text-white"`
+
+#### Mecanismo de cores e tipografia
+
+O Tailwind vem com uma paleta de cores curada, ou seja, meticulosamente planeja, permitindo que as cores de seu site, landig page, etc. sejam harmoniosas.
+
+
+
 * OpenAI: Ferramentas e interfaces como o ChatGPT e o showcase da OpenAI fazem uso do framework. 
 
 

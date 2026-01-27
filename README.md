@@ -1,7 +1,10 @@
-Tailwind
 
-<img width="551" height="281" alt="image" src="https://github.com/user-attachments/assets/5a3d5530-2ea8-4f42-a7ad-8ada78667eeb" />
-
+<div align="center">
+  <h1>Tailwind</h1>
+  <br>
+  <img width="551" height="281" alt="image" src="https://github.com/user-attachments/assets/5a3d5530-2ea8-4f42-a7ad-8ada78667eeb" />
+</div>
+<br>
 ### Como aplicar o tailwind no projeto
 Para aplicar o tailwind no seu projeto por meio de cdn é extremamente simples, ao colocar o 
 script abaixo encontrado no site oficial da tailwind (https://tailwindcss.com/docs/installation/play-cdn) na tag <head> do seu arquivo html você já está pronto para utilizar o framework no seu projeto:

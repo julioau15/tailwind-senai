@@ -12,3 +12,24 @@ Os principais exemplos são:
 * Shopify: Adotou a tecnologia em partes de sua infraestrutura e sites institucionais.
 * GitHub: Utiliza o Tailwind em projetos específicos, como o site do GitHub Copilot.
 * OpenAI: Ferramentas e interfaces como o ChatGPT e o showcase da OpenAI fazem uso do framework. 
+
+
+### Vantagem de utilizar o Tailwind
+
+Por que o Tailwind CSS é melhor que Pico, Bootstrap e Bulma?
+*	Controle total do design
+  Tailwind não impõe visual nem componentes prontos. Você cria qualquer layout sem brigar com o framework.
+
+*	Escala melhor em projetos grandes
+  Design tokens centralizados garantem consistência visual e facilitam o trabalho em equipe.
+
+*	Customização nativa.
+  Tudo é configurável no tailwind.config.js. Bootstrap, Bulma e Pico exigem sobrescritas de CSS.
+
+*	Responsividade e estados superiores
+  Breakpoints, hover, focus e dark mode são explícitos e fáceis de combinar.
+
+* Integração perfeita com frameworks modernos
+  Ideal para React, Vue, Svelte, Next.js, etc.
+
+  Tailwind CSS é superior porque oferece controle, escalabilidade e performance, enquanto Pico, Bootstrap e Bulma priorizam rapidez inicial, mas limitam projetos complexos.
